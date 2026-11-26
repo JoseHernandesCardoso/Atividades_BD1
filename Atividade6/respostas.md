@@ -74,3 +74,16 @@ ALUNO(
 # Parte 3
 
 ## Exercício 5:
+
+a) O campo telefones armazena mais de um valor
+
+b) telefone
+
+c) criar uma tabela separada que relaciona o id dos clientes com seus números de telefone
+
+d) id_cliente e id_telefone
+
+e) id_cliente dentro da tabela de telefones
+
+f) cliente 1-n telefone
+
